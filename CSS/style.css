@@ -565,9 +565,12 @@ main, .site-footer { position: relative; z-index: 1; }
 
 /* 13. REFERENCES & CONTACT ------------------------------------------- */
 .ref-grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 22px;
-  max-width: 1040px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 22px;
+  max-width: 1140px; margin: 0 auto;
 }
+.ref-grid .ref-card { grid-template-columns: 1fr; align-content: start; align-items: start; gap: 1.1rem; padding: 1.75rem; }
+.ref-grid .ref-contact li { grid-template-columns: 18px 1fr; }
+.ref-grid .ref-contact .ref-label { grid-column: 2; margin-top: -.15rem; }
 .ref-card {
   display: grid; grid-template-columns: auto 1fr; gap: 1.5rem;
   padding: 2rem;
